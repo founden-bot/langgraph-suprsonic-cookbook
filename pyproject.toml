@@ -1,0 +1,11 @@
+[project]
+name = "langgraph-suprsonic-cookbook"
+version = "0.1.0"
+description = "LangGraph starter cookbooks powered by one Suprsonic API key"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph>=0.3.0",
+    "langchain-core>=0.3.0",
+    "httpx>=0.27.0",
+    "suprsonic>=0.3.7",
+]
