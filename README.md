@@ -19,18 +19,20 @@ python examples/voice_briefing_graph.py "AI agents"
 
 ## Cost Comparison: One Suprsonic Key vs Fragmented Agent APIs
 
-Instead of paying 5 to 6 separate monthly SaaS minimums ($460+/month before real usage), every example in this repository runs on **one `SUPRSONIC_API_KEY`** and one **non-expiring prepaid balance** ($0/month minimum):
+Instead of paying several separate monthly SaaS minimums, every example in this repository runs on **one `SUPRSONIC_API_KEY`** and one **non-expiring prepaid balance** ($0/month minimum):
 
 | Workload | Separate Vendor Typical Cost | Suprsonic Volume Balance Rate | Savings |
 |---|---|---|---|
-| Web scraping to Markdown (fast / JS) | Firecrawl / Apify ($16-$49+/mo + per-page) | **$1 / 1k** (fast) or **$5 / 1k** (full JS) | Up to 80%+ |
-| Google SERP Search (Web, News, Scholar, Shopping) | SerpAPI ($15 / 1k on Developer plan) | **$3 / 1k** | **80% cheaper** |
-| Google Maps Places & Reviews | SerpAPI Maps ($15 / 1k) | **$6 / 1k** | **60% cheaper** |
-| Email Verification (real-time SMTP) | ZeroBounce ONE ($9.90 / 1k) | **$6 / 1k** | **39% cheaper** |
-| B2B Company Enrichment | People Data Labs ($100 / 1k) | **$10 / 1k** | **90% cheaper** |
-| Website Tech Stack, WHOIS & DNS | BuiltWith ($14.90 / 1k) | **$2 / 1k** | **86.6% cheaper** |
-| Headless PNG Screenshots | Separate screenshot SaaS ($29-$79/mo) | **$15 / 1k** (1 credit/call) | No separate sub |
+| Web scraping to Markdown (fast / JS) | Separate scraping subscription | **$1 / 1k** (fast) or **$5 / 1k** (full JS) | No monthly minimum |
+| Google SERP Search (Web, News, Scholar, Shopping) | SerpAPI ($15 / 1k on its Developer plan, 5,000 a month) | **$3 / 1k** | **80% less at that volume** |
+| Google Maps Places & Reviews | SerpAPI ($15 / 1k on its Developer plan, 5,000 a month) | **$6 / 1k** | **60% less at that volume** |
+| Email Verification (real-time SMTP) | Separate email verifier | **$6 / 1k** | Failed checks cost $0 |
+| B2B Company Enrichment | People Data Labs ($100 / 1k on its Pro plan, 1,000 a month) | **$10 / 1k** | **90% less at that volume** |
+| Website Tech Stack, WHOIS & DNS | BuiltWith ($14.90 / 1k on API Starter, 10,000 a month) | **$2 / 1k** | **86.6% less at that volume** |
+| Headless PNG Screenshots | Separate screenshot API | **$15 / 1k** (1 credit/call) | No separate sub |
 | Voice TTS, STT & Speaker-Labeled Audio/YouTube Transcription | Separate ElevenLabs + Deepgram billing | **2-3 credits/call** on the same balance | One key, zero minimums |
+
+Prices compared are each vendor's own published price on the plan named, at the monthly volume that plan includes (read 8 Dec 2026); their larger plans cost less per 1,000. Suprsonic is not affiliated with or endorsed by the vendors named here; their names are trademarks of their owners.
 
 ### What Suprsonic Credits Actually Buy (Plain English)
 - **Free start:** 25 free credits on signup, no credit card required.
