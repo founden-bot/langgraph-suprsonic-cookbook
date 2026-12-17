@@ -37,6 +37,7 @@ Prices compared are each vendor's own published price on the plan named, at the 
 ### What Suprsonic Credits Actually Buy (Plain English)
 - **Free start:** 25 free credits on signup, no credit card required.
 - **One-time prepaid credit packs (never expire, no monthly subscription):**
+  - **$9 Starter Pack** ([`starter_500`](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=github&utm_medium=cookbook&utm_campaign=langgraph-suprsonic-cookbook)): **500 non-expiring credits** for immediate production testing and small apps.
   - **$25 Starter Balance** ([`balance_25`](https://suprsonic.ai/app/api?buy_pack=balance_25&utm_source=github&utm_medium=cookbook&utm_campaign=langgraph-suprsonic-cookbook)) or **$25 Builder Pack** (2,000 credits)
   - **$99 Pro Pack** ([`pro_99`](https://suprsonic.ai/app/api?buy_pack=pro_99&utm_source=github&utm_medium=cookbook&utm_campaign=langgraph-suprsonic-cookbook)): **9,000 credits (+10% bonus)** for production agent & agency builds
   - **$250 Growth Pack** ([`volume_250`](https://suprsonic.ai/app/api?buy_pack=volume_250&utm_source=github&utm_medium=cookbook&utm_campaign=langgraph-suprsonic-cookbook)): **23,000 credits (+15% bonus)** or **$250 / $500 Volume Balances** ([`balance_250`](https://suprsonic.ai/app/api?buy_pack=balance_250&utm_source=github&utm_medium=cookbook&utm_campaign=langgraph-suprsonic-cookbook) / [`balance_500`](https://suprsonic.ai/app/api?buy_pack=balance_500&utm_source=github&utm_medium=cookbook&utm_campaign=langgraph-suprsonic-cookbook)) billed directly at the per-1,000 rates above.
@@ -44,7 +45,7 @@ Prices compared are each vendor's own published price on the plan named, at the 
 
 ## Keyless Pay-Per-Call for Autonomous Agents (x402 & Stripe MPP)
 
-Prefer zero signup and zero API keys for autonomous agents? All 23 core Suprsonic capabilities (Google Search & Maps, JS web scrape, screenshots, B2B email/company enrichment, PDF/invoice extraction, TTS, transcription, images, background removal, and code execution) also accept instant per-call USDC payments at `$0.01-$0.09/call` over **x402 v2 (Base USDC, Coinbase CDP Bazaar)** and **Stripe MPP (Tempo USDC.e)** with settle-after-call protection (failed upstream calls are never settled):
+Prefer zero signup and zero API keys for autonomous agents? All 26 Suprsonic capabilities (Google Search & Maps, JS web scrape, screenshots, B2B email/company enrichment, PDF/invoice extraction, TTS, transcription, images, background removal, and code execution) also accept instant per-call USDC payments at `$0.01-$0.09/call` over **x402 v2 (Base USDC, Coinbase CDP Bazaar)** and **Stripe MPP (Tempo USDC.e)** with settle-after-call protection (failed upstream calls are never settled):
 
 ```bash
 npx mppx https://suprsonic.ai/api/pay/search -X POST -H "Content-Type: application/json" \
