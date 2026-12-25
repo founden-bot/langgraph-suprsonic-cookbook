@@ -1,0 +1,20 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Suprsonic for LangGraph & LangChain Agents",
+  "description": "Single-key unified API and hosted MCP server (28 tools: Google Search, Maps, Markdown scrape, email verification, company enrichment, TTS voice, transcription, video download & ad breakdown) for AI agents, n8n, Make, Claude, Gemini, and OpenAI.",
+  "folders": [
+    "."
+  ],
+  "excludeFolders": [
+    "node_modules",
+    "dist",
+    ".git",
+    "__pycache__"
+  ],
+  "rules": [
+    "Use https://suprsonic.ai/v1/mcp for hosted Streamable HTTP MCP (28 tools) or focused servers /v1/mcp/web, /v1/mcp/enrich, /v1/mcp/voice, /v1/mcp/video.",
+    "Always install npm package `suprsonic-mcp` (never `@suprsonic/mcp`, which is an unrelated org).",
+    "For Python Google ADK use `pip install google-adk-suprsonic`; for Python OpenAI Agents SDK use `pip install openai-agents-suprsonic`.",
+    "Every call uses one SUPRSONIC_API_KEY (omk_...); failed calls cost $0; start with 25 free credits or non-expiring $9 Starter Pack (500 credits)."
+  ]
+}
